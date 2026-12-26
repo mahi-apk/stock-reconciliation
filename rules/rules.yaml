@@ -1,0 +1,27 @@
+- id: DQ001
+  description: System stock is negative (impossible to physically hold)
+  severity: high
+  owner: Inventory Control
+  table: fct_stock_position
+  condition: "system_qty < 0"
+
+- id: DQ002
+  description: Counted quantity is negative
+  severity: high
+  owner: Warehouse Team
+  table: cycle_counts
+  condition: "counted_qty < 0"
+
+- id: DQ003
+  description: Discrepancy could not be explained by any known cause
+  severity: medium
+  owner: Inventory Analyst
+  table: discrepancy_results
+  condition: "root_cause_auto = 'unexplained'"
+
+- id: DQ004
+  description: Very large variance (over 100,000 units)
+  severity: medium
+  owner: Inventory Analyst
+  table: discrepancy_results
+  condition: "ABS(variance) > 100000"

@@ -1,0 +1,5 @@
+﻿raw/
+*.duckdb
+*.parquet
+__pycache__/
+*.pyc

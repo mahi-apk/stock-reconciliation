@@ -1,0 +1,2 @@
+run_id,source_file,sha256,bytes,row_count,loaded_at_utc,status
+e5b9e0a6-9ad9-4a88-b36d-db5bea722e4c,raw/online_retail_II.xlsx,bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980,45622278,1067371,2026-12-17T09:17:56.862270+00:00,2026-12-17T09:17:56.862283+00:00
